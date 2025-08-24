@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353181631313",
+    "project_id": "arogya-fbfa3",
+    "storage_bucket": "arogya-fbfa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353181631313:android:d3ca1d46696196e2158970",
+        "android_client_info": {
+          "package_name": "lk.javainstitute.arogyachannelling"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv-RhUbgmxvraVJZlc4z0eJri9eo1pZEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
